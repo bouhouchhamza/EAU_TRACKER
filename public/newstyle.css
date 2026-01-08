@@ -1,0 +1,53 @@
+/* Base style for fancy links */
+.link-analytics,
+.link-demo {
+  position: relative;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+  letter-spacing: 0.3px;
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+/* Blue analytics link */
+.link-analytics {
+  color: #38bdf8; /* sky blue */
+}
+
+/* Purple demo link */
+.link-demo {
+  color: #a855f7; /* violet */
+}
+
+/* Underline animation */
+.link-analytics::after,
+.link-demo::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0%;
+  background: currentColor;
+  transition: width 0.35s ease;
+  border-radius: 2px;
+}
+
+/* Hover effect */
+.link-analytics:hover::after,
+.link-demo:hover::after {
+  width: 100%;
+}
+
+/* Glow effect on hover */
+.link-analytics:hover {
+  color: #7dd3fc;
+  text-shadow: 0 0 12px rgba(56,189,248,0.45);
+}
+
+.link-demo:hover {
+  color: #c084fc;
+  text-shadow: 0 0 12px rgba(168,85,247,0.45);
+}

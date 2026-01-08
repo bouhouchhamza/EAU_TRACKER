@@ -25,7 +25,7 @@
 
     <header class="header">
         <div class="container header__inner">
-            <a class="brand" href="#/">
+            <a class="brand" href="index.php">
                 <span class="brand__title">EauTrack Rural</span>
             </a>
             <a class="btn btn--ghost header__settings" href="#/settings">Settings</a>
@@ -38,9 +38,9 @@
 
     <nav id="bottomNav" class="bottomnav bottomnav--hidden">
         <div class="container bottomnav__inner">
-            <a class="pill" href="#/dashboard">Dashboard</a>
+            <a class="pill" href="index.php">Dashboard</a>
             <a class="pill" href="#/settings">Profile</a>
-            <button id="btnLogout" class="pill pill--danger" type="button">Logout</button>
+            <button href="index.php" id="btnLogout" class="pill pill--danger" type="button">Logout</button>
         </div>
     </nav>
 
